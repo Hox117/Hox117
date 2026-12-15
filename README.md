@@ -28,7 +28,7 @@ Currently focused on improving my programming skills and growing as a game devel
 |---|---|
 | Game Engine | Unity |
 | Programming | C# |
-| Web Technologies | HTML, CSS, JavaScript |
+| Web Technologies | HTML, CSS |
 | Version Control | Git, GitHub |
 | Development Areas | Gameplay Programming, Debugging, Game Architecture |
 
