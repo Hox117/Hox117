@@ -1,57 +1,69 @@
-# Hox117 | Game Developer
+# Gabriel Arráez García
+
+### Junior Game Programmer | Unity & C#
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:171326,50:593C85,100:AB78FF&height=190&section=header&text=HOX117&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=GAME%20DEVELOPMENT%20%7C%20PROGRAMMING%20%7C%20CREATIVITY&descAlignY=68&descSize=13" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:171329,50:542B91,100:9B5DE5&height=180&section=header&text=Game%20Development&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 </p>
 
-<h3 align="center">Aspiring Game Developer | Gameplay Programmer</h3>
-
 <p align="center">
-  Building interactive experiences, experimenting with gameplay systems and turning ideas into playable projects.
+  <strong>Building gameplay systems, crafting mechanics, and bringing imaginative worlds to life.</strong>
 </p>
 
 ---
 
-### 👾 About Me
+## About Me
 
-I'm a developer passionate about video games, programming and interactive experiences.
+I'm a junior game programmer passionate about game development, gameplay systems, and building scalable architectures using Unity and C#.
 
-I enjoy exploring how games work behind the scenes, designing gameplay mechanics and building systems that bring virtual worlds to life.
+I enjoy solving technical challenges, designing gameplay mechanics, debugging complex issues, and turning ideas into playable experiences.
 
-- 🎮 Focused on **Game Development and Gameplay Programming**.
-- 💻 Working with **C# and Unity**.
-- 🧩 Interested in gameplay systems, game architecture and interactive mechanics.
-- 🚀 Always learning, experimenting and building new projects.
+I'm particularly passionate about **RPGs, tactical games, and dark fantasy worlds**.
 
-### 🛠️ Technologies & Tools
+Currently focused on improving my programming skills and growing as a game developer.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,unity,git,github,html,css,js" />
-</p>
+## Technical Skills
 
-### 🎮 Featured Projects
-
-Projects I'm developing, experimenting with and learning from.
-
-| Project | Description |
+| Category | Technologies |
 |---|---|
-| [Miaugical Studios - Magic Shooter](https://github.com/Hox117/MiaugicalStudios-Magic-Shooter) | Game development project |
-| [Spinlike](https://github.com/Hox117/spinlike) | C# project |
-| [Super Mario Bros.](https://github.com/Hox117/Super-Mario-Bros.) | Web development project |
+| Game Engine | Unity |
+| Programming | C# |
+| Web Technologies | HTML, CSS, JavaScript |
+| Version Control | Git, GitHub |
+| Development Areas | Gameplay Programming, Debugging, Game Architecture |
 
-### 📊 GitHub Activity
+## Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hox117&show_icons=true&theme=tokyonight&hide_border=true&bg_color=171326&title_color=BC9AFF&icon_color=BC9AFF&text_color=E5DDF2" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hox117&layout=compact&theme=tokyonight&hide_border=true&bg_color=171326&title_color=BC9AFF&text_color=E5DDF2" height="165"/>
-</p>
+### Super Mario Bros. — Level 1 Recreation
+**Individual Academic Project · Unity · C#**
+
+Recreated the entire first level of the original Super Mario Bros. from scratch, designing the code architecture with scalability in mind to support additional levels and scenes.
+
+### Miaugical Studios — Magic Shooter
+**Academic Team Project · Team of 5 · Unity · C#**
+
+Contributed to enemy development, level design, gameplay mechanics, 3D asset integration, debugging, and game polishing. Also developed gameplay services using an interface-based AppService architecture.
+
+### Spinlike
+**Game Jam · Team of 3 · Unity**
+
+Contributed game art, bug fixing, and gameplay design. Proposed the roulette mechanic and worked on the map mechanic.
+
+## Interests
+
+- RPGs & Tactical RPGs
+- Dark Fantasy
+- Gameplay Systems & Mechanics
+- Scalable Game Architecture
+- Game Design & Development
+
+## Contact
+
+- **GitHub:** [Hox117](https://github.com/Hox117)
+- **Email:** arraezgargargabriel@gmail.com
 
 ---
 
 <p align="center">
-  <i>"Every great game starts with an idea and a little bit of code."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:AB78FF,100:171326&height=100&section=footer" width="100%"/>
+  <i>"Every world has a story. Every mechanic brings it to life."</i>
 </p>
